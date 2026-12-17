@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relvito Docs · Support and Privacy</title>
+  <meta name="description" content="Support and privacy information for the Relvito Docs scanner, document vault, and PDF tools.">
+  <style>
+    :root { color-scheme: light dark; --bg: #f4f5f7; --ink: #202938; --accent: #40556f; --rule: #cad0d9; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #171d27; --ink: #e7eaf0; --accent: #b7cbe6; --rule: #4c5767; }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    main { width: min(100% - 2.5rem, 44rem); margin: 3rem auto; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; padding-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { font-size: clamp(2.2rem, 6vw, 3.1rem); margin: 2rem 0 .5rem; }
+    h2 { margin: 2rem 0 .5rem; }
+    h3 { margin: 1.5rem 0 .5rem; font-size: 1.04rem; }
+    p { margin: .45rem 0 .9rem; }
+    #privacy { border-top: 1px solid var(--rule); margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Page sections">
+      <a href="#support">Support</a>
+      <a href="#privacy">Privacy policy</a>
+    </nav>
+    <h1>Relvito Docs</h1>
+    <section id="support" aria-labelledby="support-heading">
+      <h2 id="support-heading">Support</h2>
+      <p>Email <a href="mailto:hello@relvito.com?subject=Relvito%20Docs%20support">hello@relvito.com</a> for help. Include your app version, device model, and a short description. Keep documents, passwords, and PINs private when contacting support.</p>
+      <h3>Scanning offline</h3>
+      <p>Choose <strong>Open offline camera</strong> if Android’s Google scanner needs to download its module, or to scan without a network connection.</p>
+      <h3>Restoring a backup</h3>
+      <p>In Settings, choose <strong>Restore from file</strong>, select the backup file, and enter the password used to create it. The backup password is required to decrypt the file.</p>
+    </section>
+    <section id="privacy" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Privacy policy</h2>
+      <p>This policy applies to the Relvito Docs app for iOS and Android. Direct privacy requests to <a href="mailto:hello@relvito.com?subject=Relvito%20Docs%20privacy">hello@relvito.com</a>.</p>
+      <h3>Documents, app settings, and permissions</h3>
+      <p>Relvito Docs works without an account or a Relvito server. The app processes scans, PDFs, recognized text, signatures, and document details on your device. The vault encrypts saved documents and their metadata with SQLCipher. The app stores the vault key in your device’s secure storage. If you enable biometric unlock, your operating system handles the biometric check. The app receives the result and has no access to biometric templates.</p>
+      <p>The camera is used when you choose to scan. If you enable notifications, the app schedules expiration and backup reminders on your device. File access is scoped to the files or folders you choose.</p>
+      <h3>Android scanner and OCR diagnostics</h3>
+      <p>The Android app uses Google ML Kit for its system document scanner and text recognition. ML Kit processes document images and recognized text on your device. Google may receive an identifier scoped to an installation and technical information such as app and device details, feature usage, processing times, input and output sizes, and errors. ML Kit sends these diagnostics using HTTPS. Google Play services may download the scanner module. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google’s ML Kit data disclosures</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a> for details.</p>
+      <h3>Exports, sharing, and backups</h3>
+      <p>You decide where to save or share an export. A recipient or file provider you choose, such as iCloud Drive or Google Drive, may receive the exported file and handle it under its own policy. Relvito Docs encrypts backups with the backup password before saving them. Automatic backups use the folder you select and depend on the device and file provider giving the app access.</p>
+      <h3>Retention and deletion</h3>
+      <p>You can delete individual documents inside the app. Removing the app deletes its local vault. Existing exports, copies sent to recipients, and backups outside the app are managed separately wherever they were saved.</p>
+    </section>
+  </main>
+</body>
+</html>
